@@ -1,0 +1,186 @@
+[
+  {
+    "id": 39,
+    "question_category": "General and Synthetic",
+    "question": "Are there fewer tandem bikes that are behind the brown metal bicycle than matte trucks on the left side of the green object?",
+    "gt_answer": "No",
+    "image_path": "./blinkbench/39.png",
+    "origial_question": "Are there fewer tandem bikes that are behind the brown metal bicycle than matte trucks on the left side of the green object? Choices: ['Yes' 'No']",
+    "origial_gt_answer": "No",
+    "step1": {
+      "modification_type": "Count",
+      "target_object": "matte trucks (gray pickup truck)",
+      "modification_detail": "Add one gray matte pickup truck to the left side of the green double-decker bus",
+      "prompt": "Add one gray matte pickup truck to the left side of the green double-decker bus.",
+      "answer": "Yes",
+      "image_path": "./blinkbench/39_1.png"
+    },
+    "step2": {
+      "modification_type": "Count",
+      "target_object": "tandem bikes (purple tandem bike)",
+      "modification_detail": "Add one purple tandem bike behind the brown metal bicycle",
+      "prompt": "Add one purple tandem bike behind the brown metal bicycle.",
+      "answer": "No",
+      "image_path": "./blinkbench/39_2.png"
+    },
+    "step3": {
+      "modification_type": "Count",
+      "target_object": "the purple tandem bike added in step 2",
+      "modification_detail": "Remove the purple tandem bike that was added behind the brown metal bicycle",
+      "prompt": "Remove the purple tandem bike that was added behind the brown metal bicycle.",
+      "answer": "Yes",
+      "image_path": "./blinkbench/39_3.png"
+    }
+  },
+  {
+    "id": 40,
+    "question_category": "General and Synthetic",
+    "question": "Is the number of big shiny cars in front of the red airliner greater than the number of big purple road bikes?",
+    "gt_answer": "Yes",
+    "image_path": "./blinkbench/40.png",
+    "origial_question": "Is the number of big shiny cars in front of the red airliner greater than the number of big purple road bikes? Choices: ['Yes' 'No']",
+    "origial_gt_answer": "Yes",
+    "step1": {
+      "modification_type": "Count",
+      "target_object": "big purple road bike",
+      "modification_detail": "Add one big purple road bike to the image",
+      "prompt": "Add one big purple road bike to the scene with the vehicles",
+      "answer": "No (1 big shiny car vs 1 big purple road bike: 1 is not greater than 1)",
+      "image_path": "./blinkbench/40_1.png"
+    }
+  },
+  {
+    "id": 41,
+    "question_category": "General and Synthetic",
+    "question": "Are there fewer gray trucks that are in front of the large aeroplane than big yellow metal objects in front of the purple object?",
+    "gt_answer": "No",
+    "image_path": "./blinkbench/41.png",
+    "origial_question": "Are there fewer gray trucks that are in front of the large aeroplane than big yellow metal objects in front of the purple object? Choices: ['Yes' 'No']",
+    "origial_gt_answer": "No",
+    "step1": {
+      "modification_type": "Position",
+      "target_object": "small gray pickup truck",
+      "modification_detail": "Move the small gray pickup truck to a position directly in front of (below) the large teal airplane",
+      "prompt": "Move the small gray pickup truck to be in front of (below) the large teal airplane.",
+      "answer": "No",
+      "image_path": "./blinkbench/41_1.png"
+    }
+  },
+  {
+    "id": 42,
+    "question_category": "General and Synthetic",
+    "question": "Subtract all small cyan cubes. Subtract all large yellow rubber cubes. How many objects are left?",
+    "gt_answer": "8",
+    "image_path": "./blinkbench/42.png",
+    "origial_question": null,
+    "origial_gt_answer": null,
+    "step1": {
+      "modification_type": "Attribute",
+      "target_object": "small cyan cube",
+      "modification_detail": "Change the color of the small cyan cube to red",
+      "prompt": "Change the color of the small cyan cube to red.",
+      "answer": "9",
+      "image_path": "./blinkbench/42_1.png"
+    }
+  },
+  {
+    "id": 43,
+    "question_category": "General and Synthetic",
+    "question": "Are there fewer large red metallic things that are on the left side of the cyan shiny scooter than things that are in front of the small jet?",
+    "gt_answer": "Yes",
+    "image_path": "./blinkbench/43.png",
+    "origial_question": "Are there fewer large red metallic things that are on the left side of the cyan shiny scooter than things that are in front of the small jet? Choices: ['Yes' 'No']",
+    "origial_gt_answer": "Yes",
+    "step1": {
+      "modification_type": "Count",
+      "target_object": "small teal biplane",
+      "modification_detail": "Remove the small teal biplane from the image",
+      "prompt": "Remove the small teal biplane from the image.",
+      "answer": "Yes",
+      "image_path": "./blinkbench/43_1.png"
+    },
+    "step2": {
+      "modification_type": "Count",
+      "target_object": "cyan shiny scooter",
+      "modification_detail": "Remove the cyan shiny scooter from the image",
+      "prompt": "Remove the cyan shiny scooter from the image.",
+      "answer": "No",
+      "image_path": "./blinkbench/43_2.png"
+    },
+    "step3": {
+      "modification_type": "Count",
+      "target_object": "large red metallic objects (left of original scooter position)",
+      "modification_detail": "Add one large red metallic truck left of the original position of the cyan scooter",
+      "prompt": "Add one large red metallic truck left of where the cyan scooter was originally located.",
+      "answer": "No",
+      "image_path": "./blinkbench/43_3.png"
+    }
+  },
+  {
+    "id": 44,
+    "question_category": "General and Synthetic",
+    "question": "Is the number of gray rubber double buss right of the small red aeroplane the same as the number of small objects that are left of the tiny gray matte bicycle?",
+    "gt_answer": "No",
+    "image_path": "./blinkbench/44.png",
+    "origial_question": "Is the number of gray rubber double buss right of the small red aeroplane the same as the number of small objects that are left of the tiny gray matte bicycle? Choices: ['Yes' 'No']",
+    "origial_gt_answer": "No",
+    "step1": {
+      "modification_type": "Count",
+      "target_object": "small gray rubber double - decker bus",
+      "modification_detail": "Add one small gray rubber double - decker bus to the right of the small red airplane",
+      "prompt": "Add one small gray rubber double - decker bus to the right of the small red airplane.",
+      "answer": "No (The number of gray rubber double buses right of the red airplane is 1, and the number of small objects left of the tiny gray matte bicycle is 4, so they are not the same)",
+      "image_path": "./blinkbench/44_1.png"
+    }
+  },
+  {
+    "id": 45,
+    "question_category": "General and Synthetic",
+    "question": "Subtract all purple matte blocks. Subtract all brown things. How many objects are left?",
+    "gt_answer": "5",
+    "image_path": "./blinkbench/45.png",
+    "origial_question": null,
+    "origial_gt_answer": null,
+    "step1": {
+      "modification_type": "Attribute",
+      "target_object": "brown sphere",
+      "modification_detail": "Change the color of the brown sphere from brown to blue",
+      "prompt": "Change the color of the brown sphere to blue.",
+      "answer": "6",
+      "image_path": "./blinkbench/45_1.png"
+    },
+    "step2": {
+      "modification_type": "Attribute",
+      "target_object": "green cube",
+      "modification_detail": "Change the color of the green cube from green to brown",
+      "prompt": "Change the color of the green cube to brown.",
+      "answer": "5",
+      "image_path": "./blinkbench/45_2.png"
+    },
+    "step3": {
+      "modification_type": "Count",
+      "target_object": "blue sphere (previously brown sphere)",
+      "modification_detail": "Remove the blue sphere from the image",
+      "prompt": "Remove the blue sphere from the image.",
+      "answer": "4",
+      "image_path": "./blinkbench/45_3.png"
+    }
+  },
+  {
+    "id": 46,
+    "question_category": "General and Synthetic",
+    "question": "Subtract all large matte cubes. Subtract all matte blocks. How many objects are left?",
+    "gt_answer": "4",
+    "image_path": "./blinkbench/46.png",
+    "origial_question": null,
+    "origial_gt_answer": null,
+    "step1": {
+      "modification_type": "Count",
+      "target_object": "small matte cube",
+      "modification_detail": "Add one small matte cube to the scene",
+      "prompt": "Add one small matte cube to the image containing the purple cylinder, gold cylinder, blue cube, silver cube, and red cylinder.",
+      "answer": "5",
+      "image_path": "./blinkbench/46_1.png"
+    }
+  }
+]
